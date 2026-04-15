@@ -1,0 +1,66 @@
+.root{
+    align-items: center;
+    border-radius: 5px;
+    color: black;
+    cursor: pointer;
+    display: inline-flex;
+    font-weight: 500;
+    height: 35px;
+    letter-spacing: 0;
+    margin: 0;
+    overflow: hidden;
+    place-content: flex-start;
+    position: relative;
+    white-space: nowrap;
+}
+
+.root > a, .root > span {
+    padding: 0 1rem;
+    white-space: nowrap;
+}
+
+.root {
+    transition: border-color 0.25s ease-in, background-color 0.25s ease-in,
+    color 0.25s ease-in;
+    will-change: border-color, background-color, color;
+}
+
+.root.defualt, .root.defualt:link, .root.defualt:visited {
+    background-color: transparent;
+    border: 1px solid transparent;
+    color: black;
+}
+
+.root.defualt:hover, .root.defualt:active {
+    background-color: transparent;
+    border: 1px solid #dbd8e3;
+    color: black;
+}
+
+.root.blue, .root.blue:link, .root.blue:visited {
+    background-color: lightskyblue;
+    border: 1px solid lightskyblue;
+    color: white;
+    text-decoration: none;
+}
+
+.root.blue:hover, .root.blue:active {
+    background-color: transparent;
+    border: 1px solid black;
+    color: black;
+    text-decoration: none;
+}
+
+.root.disabled, .root.disabled:link, .root.disabled:visited {
+    background-color: transparent;
+    border: 1px solid #dbd8e3;
+    color: #dbd8e3;
+    text-decoration: none;
+}
+
+.root.disabled:hover, .root.disabled:active {
+    background-color: transparent;
+    border: 1px solid #dbd8e3;
+    color: #dbd8e3;
+    text-decoration: none;
+}
